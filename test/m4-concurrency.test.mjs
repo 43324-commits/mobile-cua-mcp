@@ -506,8 +506,8 @@ describe('Phase M4.3: multi-client concurrency, lease fencing, anti-peeking & Ge
   });
 
   it('4. merges Gemini CLI settings losslessly, enforces loopback broker URL, and writes timestamped backup on apply', () => {
-    const fakeRoot = join('C:', 'workspace', 'mobile-cua-mcp');
-    const fakeNode = join('C:', 'tools', 'node.exe');
+    const fakeRoot = join(tmpdir(), 'workspace', 'mobile-cua-mcp');
+    const fakeNode = join(tmpdir(), 'tools', 'node');
     const mcpConfig = buildGeminiMcpConfig({
       nodePath: fakeNode,
       rootDir: fakeRoot,
