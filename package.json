@@ -1,0 +1,30 @@
+{
+  "name": "mobile-cua-mcp",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Zero-dependency Node.js device broker and dual-role taint-isolated MCP server for multi-agent Android and iOS control.",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "android",
+    "ios",
+    "adb",
+    "pymobiledevice3",
+    "computer-use",
+    "multi-agent",
+    "taint-isolation",
+    "device-broker"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "smoke": "node ./bin/smoke.mjs --all",
+    "doctor": "node ./bin/doctor.mjs",
+    "broker": "node ./bin/broker.mjs",
+    "mcp:control": "node ./bin/mcp-stdio.mjs --role=control",
+    "mcp:perception": "node ./bin/mcp-stdio.mjs --role=perception",
+    "test": "node --test test/*.test.mjs"
+  }
+}

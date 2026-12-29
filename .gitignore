@@ -1,0 +1,13 @@
+runtime/
+config/devices.local.json
+*.log
+.env
+.env.*
+*.png
+*.jpg
+*.jpeg
+*.tmp
+__pycache__/
+*.pyc
+node_modules/
+.DS_Store

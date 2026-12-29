@@ -1,0 +1,29 @@
+{
+  "broker": {
+    "host": "127.0.0.1",
+    "port": 19860
+  },
+  "devices": [
+    {
+      "id": "android",
+      "platform": "android",
+      "transport": "auto",
+      "bridge": {
+        "url": "http://100.x.y.z:8765",
+        "protocol": "auto",
+        "enabled": false
+      },
+      "serial": "auto",
+      "adbPath": "adb",
+      "touchEventPath": "auto"
+    },
+    {
+      "id": "iphone",
+      "platform": "ios",
+      "transport": "ios-bridge",
+      "bridgeUrl": "http://127.0.0.1:18899",
+      "autoStartBridge": false,
+      "pythonPath": "auto"
+    }
+  ]
+}

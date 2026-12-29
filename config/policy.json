@@ -1,0 +1,89 @@
+{
+  "version": "1.0.0",
+  "defaultControl": "deny",
+  "denyCategories": [
+    "banking",
+    "payment",
+    "password_manager",
+    "authenticator",
+    "crypto_wallet",
+    "credential_settings"
+  ],
+  "denyAppIds": {
+    "android": [
+      "com.eg.android.AlipayGphone",
+      "com.unionpay",
+      "com.unionpay.tsmservice.mi",
+      "com.mipay.wallet",
+      "com.xiaomi.payment",
+      "com.miui.nextpay",
+      "com.android.vending",
+      "com.android.packageinstaller",
+      "com.icbc",
+      "com.chinamworld.main",
+      "com.chinamworld.bocmbci",
+      "com.android.bankabc",
+      "cmb.pb",
+      "com.pingan.paces.ccms",
+      "com.bitwarden.mobile",
+      "com.onepassword.android",
+      "keepass2android.keepass2android",
+      "com.google.android.apps.authenticator2",
+      "com.azure.authenticator",
+      "com.tencent.mm.plugin.wallet",
+      "com.tencent.mm.framework.app.UIPageFragmentActivity"
+    ],
+    "ios": [
+      "com.apple.Passbook",
+      "com.apple.Passwords",
+      "com.apple.Keychain",
+      "com.alipay.iphoneclient",
+      "com.unionpay.chsp",
+      "com.agilebits.onepassword7",
+      "com.8bit.bitwarden",
+      "com.google.Authenticator",
+      "com.microsoft.azureauthenticator",
+      "com.icbc.iphoneclient",
+      "com.ccb.ccbHome",
+      "com.cmbchina.MPBBank"
+    ]
+  },
+  "denyActivityPatterns": [
+    "wallet",
+    "payui",
+    "checkout",
+    "cashier",
+    "password",
+    "biometric",
+    "keyguard",
+    "grantpermissions",
+    "credential",
+    "otp",
+    "verifycode"
+  ],
+  "allowedControlApps": {
+    "android": [
+      "com.android.settings",
+      "com.miui.home",
+      "com.miui.calculator",
+      "com.miui.notes",
+      "com.miui.weather2",
+      "com.android.deskclock"
+    ],
+    "ios": [
+      "com.apple.Preferences",
+      "com.apple.springboard",
+      "com.apple.calculator",
+      "com.apple.mobilenotes",
+      "com.apple.weather",
+      "com.apple.mobiletimer"
+    ]
+  },
+  "supervisedMaxSteps": 6,
+  "autonomousMaxSteps": 12,
+  "denyUnknownForeground": true,
+  "denyUnknownLockState": true,
+  "requireHumanInputGuardForAutonomous": true,
+  "allowSupervisedWithoutHumanInput": true,
+  "approvalTtlMs": 120000
+}

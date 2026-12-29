@@ -1,0 +1,26 @@
+{
+  "settings": {
+    "android": "com.android.settings",
+    "ios": "com.apple.Preferences"
+  },
+  "home": {
+    "android": "com.miui.home",
+    "ios": "com.apple.springboard"
+  },
+  "calculator": {
+    "android": "com.miui.calculator",
+    "ios": "com.apple.calculator"
+  },
+  "notes": {
+    "android": "com.miui.notes",
+    "ios": "com.apple.mobilenotes"
+  },
+  "weather": {
+    "android": "com.miui.weather2",
+    "ios": "com.apple.weather"
+  },
+  "clock": {
+    "android": "com.android.deskclock",
+    "ios": "com.apple.mobiletimer"
+  }
+}
